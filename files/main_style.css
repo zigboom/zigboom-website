@@ -165,3 +165,42 @@ blockquote { margin: 10px 0; padding-left: 20px; border-left: 4px solid #ddd; fo
 .product-grid .product-grid-image .product-grid__image-sale-banner-wrapper {background: #00b4ff;}
 #wsite-com-category-product-group .category__image-sale-banner-wrapper {background: #00b4ff;}
 #wsite-search-product-results .wsite-search-product-result .wsite-search-product-image-container .search__image-sale-banner-wrapper {background: #00b4ff;}
+
+
+@media (max-width: 992px) {
+
+    #logo {
+        padding: 0px 10px;
+		max-width: 200px;
+		display: block;
+    }
+
+    #nav {
+        display: block;
+    }
+	
+	#nav ul {
+    text-align: center;
+    overflow: hidden;
+	}
+	
+	#nav ul li {
+    list-style: none;
+    display: inline-block;
+	}
+	
+    #nav-trigger {
+        display: none;
+    }
+	
+	#nav > ul li:first-child a {
+    padding-left: 0px !important;
+	}
+	
+	#nav ul li a {
+    display: block;
+    padding: 0px 5px;
+    font-size: 14px;
+    text-transform: uppercase;
+	}
+}

@@ -204,3 +204,7 @@ blockquote { margin: 10px 0; padding-left: 20px; border-left: 4px solid #ddd; fo
     text-transform: uppercase;
 	}
 }
+
+#pg902378041718587622, #pg537527319989981955 {
+	display: none !important;
+}
